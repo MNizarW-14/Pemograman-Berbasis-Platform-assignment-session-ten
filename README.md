@@ -9,7 +9,7 @@ tugas-prisma-api/
 ├── prisma/
 │   ├── migrations/
 │   └── schema.prisma
-├── screenshot/
+├── Screenshot/
 ├── src/
 │   ├── controllers/
 │   │   ├── book.controller.js
