@@ -69,20 +69,20 @@ tugas-prisma-api/
 ### Endpoint API
 Base URL: http://localhost:3000/api
 
-1. Books (/api/books)
-    GET /api/books — ambil daftar buku (mendukung query q dan page)
-    GET /api/books/:id — ambil detail buku berdasarkan id
-    POST /api/books — tambah buku baru (isbn 13 karakter, title, author, stock)
-    PUT /api/books/:id — perbarui data buku berdasarkan id
-
-2. Members (/api/members)
-    GET /api/members — ambil daftar anggota (mendukung query q dan page)
-    GET /api/members/:id — ambil detail anggota berdasarkan id
-    POST /api/members — tambah anggota baru (name, email)
-    PUT /api/members/:id — perbarui data anggota berdasarkan id
-
-3. Loans (/api/loans)
-    GET /api/loans — ambil daftar peminjaman beserta relasi book dan member
-    GET /api/loans/:id — ambil detail peminjaman berdasarkan id
-    POST /api/loans — buat data peminjaman baru (bookId, memberId, opsional returnedAt)
-    PUT /api/loans/:id — perbarui data peminjaman (misalnya mengisi returnedAt)
+1. Books (/api/books)  
+    GET /api/books — ambil daftar buku (mendukung query q dan page)  
+    GET /api/books/:id — ambil detail buku berdasarkan id  
+    POST /api/books — tambah buku baru (isbn 13 karakter, title, author, stock)  
+    PUT /api/books/:id — perbarui data buku berdasarkan id  
+  
+2. Members (/api/members)  
+    GET /api/members — ambil daftar anggota (mendukung query q dan page)  
+    GET /api/members/:id — ambil detail anggota berdasarkan id  
+    POST /api/members — tambah anggota baru (name, email)  
+    PUT /api/members/:id — perbarui data anggota berdasarkan id  
+  
+3. Loans (/api/loans)  
+    GET /api/loans — ambil daftar peminjaman beserta relasi book dan member  
+    GET /api/loans/:id — ambil detail peminjaman berdasarkan id  
+    POST /api/loans — buat data peminjaman baru (bookId, memberId, opsional returnedAt)  
+    PUT /api/loans/:id — perbarui data peminjaman (misalnya mengisi returnedAt)  
